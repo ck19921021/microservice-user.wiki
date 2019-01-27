@@ -10,7 +10,7 @@
 ***
 1. IndexController
 ***
-UpdatePhoneController
+1. UpdatePhoneController
 
 
 
