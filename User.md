@@ -13,5 +13,8 @@
 1. UpdatePhoneController
 ***
 1. UpdatePayPasswodController
+***
+1. UpdateBalanceController
+
 
 
