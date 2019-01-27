@@ -7,5 +7,7 @@
 1. UpdateSigninPasswodController
 ***
 1. AuthenticationController
+***
+1. IndexController
 
 
