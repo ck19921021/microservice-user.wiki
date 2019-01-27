@@ -15,6 +15,9 @@
 1. UpdatePayPasswodController
 ***
 1. UpdateBalanceController
+***
+1. UpdateFaceIdController
+
 
 
 
