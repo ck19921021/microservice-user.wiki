@@ -22,6 +22,8 @@ com.pro.user.app.sms
 ***
 1. UpdateFaceIdController
 
+1. AuthorizationController
+
 
 
 
