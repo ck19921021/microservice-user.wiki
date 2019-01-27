@@ -1,11 +1,11 @@
 1. SignupController
 ***
-com.pro.user.signup
+com.pro.user.app.signup
 ***
-com.pro.user.signin
+com.pro.user.app.signin
 1. SigninController
 ***
-com.pro.user.sms
+com.pro.user.app.sms
 1. SmsController
 ***
 1. UpdateSigninPasswodController
